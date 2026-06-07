@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Caceres Rossi
+    given-names: Renzo
+    email: arenzocaceresrossi@gmail.com
+    orcid: "https://orcid.org/0009-0005-0744-854X"
+title: "agridatasets"
+version: 0.1.0
+date-released: 2026-06-07
+abstract: "A curated collection of agricultural, agronomic, and livestock datasets for data analysis, statistical modeling, and machine learning research. Includes crop yield trials, soil Munsell mineral classifications, field uniformity experiments, forestry genetics, plant disease infestations, pesticide efficacy, biological pest controls, dairy cattle and broiler chicken development tracking, and more from curated R packages on CRAN."
+keywords:
+  - agriculture
+  - agronomy
+  - datasets
+  - crop yield
+  - soil science
+  - forestry
+  - horticulture
+  - plant pathology
+  - entomology
+  - livestock
+  - animal science
+  - pesticides
+  - uniform trials
+  - split plot
+  - latin square
+  - experimental design
+  - munsell color
+  - data science
+  - statistics
+  - research
+  - open science
+  - open data
+  - agricultural statistics
+license: MIT
+repository-code: "https://github.com/lightbluetitan/agridatasets-py"
+type: software
