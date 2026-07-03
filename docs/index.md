@@ -97,7 +97,7 @@ All dataset names in `agridatasets` follow a consistent naming pattern:
 
 #### Some Datasets available at `agridatasets`
 
-Every dataset is **exclusively focused on legal, criminal justice, and political topics for
+Every dataset is **exclusively focused on agricultural, agronomic, livestock, and related topics for
 data analysis, statistical modeling, and machine learning**:
 
 - **bamboo_growth**: Bamboo growth observations across different geographic locations and transects.

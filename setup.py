@@ -45,7 +45,6 @@ setup(
         "License :: OSI Approved :: MIT License",
 
         # Topics
-        "Topic :: Scientific/Engineering :: Agriculture",
         "Topic :: Scientific/Engineering :: Artificial Intelligence",
         "Topic :: Scientific/Engineering :: Information Analysis",
         "Topic :: Scientific/Engineering :: Mathematics",
